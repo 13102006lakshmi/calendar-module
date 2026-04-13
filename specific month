@@ -1,0 +1,13 @@
+import calendar
+
+# Program to display a particular month of a year
+
+# Take input for year and month
+year = int(input("Enter year (e.g. 2025): "))
+month = int(input("Enter month (1-12): "))
+
+try:
+    # Display the calendar for the given month and year
+    print("\n", calendar.month(year, month))
+except:
+    print("Invalid input! Please enter a valid year and month.")
